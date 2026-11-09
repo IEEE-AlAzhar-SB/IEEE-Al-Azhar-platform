@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/IEEE-AlAzhar-SB/IEEE-Website
+[submodule "backend"]
+	path = backend
+	url = https://github.com/IEEE-AlAzhar-SB/ieee-alazhar-api
+[submodule "sanity-studio"]
+	path = sanity-studio
+	url = https://github.com/Marwan-Mamdouh/ieee-sanity-studio
